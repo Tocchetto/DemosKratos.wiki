@@ -2,7 +2,7 @@
 Ferramenta que permite escolher democraticamente ideias propostas pelos próprios usuários.
 
 ## Opinião da maioria 
-É possível utilizar essa ferramenta para determinar qual a opinião da maioria dos participantes do grupo, acerca dos mais diversos assuntos e também para as mais diversas finalidades.
+É possível utilizar essa ferramenta para determinar qual a opinião da maioria dos participantes de um determinado grupo acerca dos mais diversos assuntos e também para as mais diversas finalidades.
 
 >`Abaixo um exemplo hipotético onde moradores de um condomínio farão o uso dessa ferramenta para, de forma conjunta e democrática, fazerem decisões impactam à todos...`
 >
