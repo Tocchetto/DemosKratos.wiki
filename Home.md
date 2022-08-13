@@ -4,11 +4,12 @@ Ferramenta que permite escolher democraticamente ideias propostas pelos próprio
 ## Opinião da maioria 
 É possível utilizar essa ferramenta para determinar qual a opinião da maioria dos participantes do grupo, acerca dos mais diversos assuntos e também para as mais diversas finalidades.
 
+---
+
 Exemplo:
 
 ```
-Moradores de um condomínio utilizando essa ferramenta para, 
-de forma conjunta e democrática, fazer decisões que irão impactar à todos.
+Moradores de um condomínio utilizando essa ferramenta para, de forma conjunta e democrática, fazer decisões que irão impactar à todos.
 ```
 
 Vamos supor que João, um dos moradoradores do condomínio, gostaria de propor o aperfeiçoamento do sistema de segurança do mesmo, e abre um novo tópico para votação expondo a sua. Após colocar o tópico em votação, a maioria dos moradores o apoiaram, dando espaço para que agora, novos tópicos a respeito do aperfeiçoamento do sistema de segurança sejam levantados.
@@ -22,6 +23,8 @@ Paula, que também mora nesse mesmo condomínio, também criou um tópico sobre 
 O tópico criado por Paula não obteve apoio o suficiente, demonstrando que a maioria das pessoas (por qualquer motivo que seja) não apoiam a contratação de um vigilante noturno, removendo essa possibilidade da pauta. Já o tópico criado por Jéssica obteve apoio da maioria dos moradores. 
 
 Sabendo que o tópico de Paula foi aceito, João criou mais um tópico com o orçamento de uma empresa que poderia realizar o serviço e colocou em votação. Novos tópicos foram sendo criados até que a instalação da nova cerca pudesse ser feita, levando em consideração os tópicos que foram discutidos e aprovados em conjunto por todos os membros do grupo (moradores do condomínio).
+
+---
 
 # Usuários
 Cada usuário pode criar quantos "tópicos" quiser, cada tópico entra em votação a partir do momento de criação do mesmo.
