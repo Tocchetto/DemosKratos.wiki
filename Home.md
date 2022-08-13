@@ -1,20 +1,35 @@
 # Bora de Maiora
-Aplicação que permite escolher democraticamente ideias propostas pelos próprios usuários.
+Ferramenta que permite escolher democraticamente ideias propostas pelos próprios usuários.
 
 ## Opinião da maioria 
-É possível utilizar a aplicação para determinar qual a opinião da maioria dos participantes do grupo, para as mais diversas finalidades.
+É possível utilizar essa ferramenta para determinar qual a opinião da maioria dos participantes do grupo, acerca dos mais diversos assuntos e também para as mais diversas finalidades.
+
+Exemplo:
+
+```
+Moradores de um condomínio utilizando essa ferramenta para, 
+de forma conjunta e democrática, fazer decisões que irão impactar à todos.
+```
+
+Vamos supor que João, um dos moradoradores do condomínio, gostaria de propor o aperfeiçoamento do sistema de segurança do mesmo, e abre um novo tópico para votação expondo a sua. Após colocar o tópico em votação, a maioria dos moradores o apoiaram, dando espaço para que agora, novos tópicos a respeito do aperfeiçoamento do sistema de segurança sejam levantados.
+
+Outros moradores agora, utilizando como base o tópico criado por João, poderão criar tópicos a 
 
 # Usuários
 Cada usuário pode criar quantos "tópicos" quiser, cada tópico entra em votação a partir do momento de criação do mesmo.
 
-# Tópicos
-Tópicos nada mais são do que ideias/opiniões acerca de qualquer assunto
+## Tópicos
+Tópicos servem para expor ideias/opiniões/sugestões/(etc...) acerca de qualquer assunto. A ideia dos mesmos é entender quantas pessoas que fazem parte de um determinado grupo, apoiam/simpatizam com as ideias/opiniões/sugestões/(etc...) descritas em um tópico.
+
 Topicos possuem quatro "estados" distintos, são eles:
 
 1. Em desenvolvimento
 2. Em votação
 3. Consentido
 4. Vetado
+
+### Modificações em um tópico 
+Modificações em tópicos que ja saíram do estado **em desenvolvimento** e entraram no estado **em votação** também precisam ser aprovadas pela maioria dos membros do grupo para que sejam efetivadas, ou seja, basicamente um novo tópico sugerindo a edição do tópico atual sera criada e passará pelo mesmo processo de votação que qualquer outro tópico.
 
 ## Em desenvolvimento
 Quando um tópico esta no estado _**em desenvolvimento**_, o mesmo esta em processo de construção de forma colaborativa, ou seja, esse estado serve para permitir que todos os usuários do grupo possam, de forma conjunta, colaborar na construção de um tópico antes de efetivamente coloca-lo em votação.
