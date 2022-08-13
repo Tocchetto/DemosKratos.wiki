@@ -4,11 +4,8 @@ Ferramenta que permite escolher democraticamente ideias propostas pelos próprio
 ## Opinião da maioria 
 É possível utilizar essa ferramenta para determinar qual a opinião da maioria dos participantes do grupo, acerca dos mais diversos assuntos e também para as mais diversas finalidades.
 
->Exemplo:
+>`Abaixo um exemplo hipotético onde moradores de um condomínio farão o uso dessa ferramenta para, de forma conjunta e democrática, fazerem decisões impactam à todos...`
 >
->```
->Moradores de um condomínio utilizando essa ferramenta para, de forma conjunta e democrática, fazer decisões que irão impactar à todos.
->```
 >
 >Vamos supor que João, um dos moradoradores do condomínio, gostaria de propor o aperfeiçoamento do sistema de segurança do mesmo, e abre um novo tópico para votação expondo a sua. Após colocar o tópico em votação, a maioria dos moradores o apoiaram, dando espaço para que agora, novos tópicos a respeito do aperfeiçoamento do sistema de segurança sejam levantados.
 >
