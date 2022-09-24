@@ -7,7 +7,7 @@ Ferramenta que permite escolher democraticamente ideias propostas pelos próprio
 >`Abaixo um exemplo hipotético onde moradores de um condomínio farão o uso dessa ferramenta para, de forma conjunta e democrática, fazerem decisões que impactam à todos...`
 >
 >
->Vamos supor que João, um dos moradoradores do condomínio, gostaria de propor o aperfeiçoamento do sistema de segurança do mesmo, e abre um novo tópico para votação expondo a sua. Após colocar o tópico em votação, a maioria dos moradores o apoiaram, dando espaço para que agora, novos tópicos a respeito do aperfeiçoamento do sistema de segurança sejam levantados.
+>Vamos supor que João, um dos moradoradores do condomínio, gostaria de propor o aperfeiçoamento do sistema de segurança do mesmo, e abre um novo tópico para votação expondo a sua ideia. Após colocar o tópico em votação, a maioria dos moradores o apoiaram, dando espaço para que agora, novos tópicos a respeito do aperfeiçoamento do sistema de segurança sejam levantados.
 >
 >Agora além de João, outros moradores (que utilizarão como base o tópico criado por João), poderão criar novos tópicos para colocar a ideia de João em prática, e foi exatamente isso que Jéssica fez.
 >
