@@ -1,4 +1,4 @@
-# Bora de Maiora
+#  Demos
 Ferramenta que permite escolher democraticamente ideias propostas pelos próprios usuários.
 
 ## Opinião da maioria 
